@@ -1,26 +1,17 @@
-# way_home
+![way_home's GitHub Stats](https://github-readme-stats.vercel.app/api?username=wayhomeGG&show_icons=true)
 
-在校学生，习惯借助 AI 做理性分析：先把问题拆开、理清结构，再一步步验证，最后落到能用的小工具里。
-
-## 关注方向
-
-- 协议分析与逆向工程
-- 用 Python、JavaScript 写点趁手的小工具
-
-## 技术栈
-
-Python · JavaScript · Flask · GPX / FIT / TCX
-
-## 一些习惯
-
+这里是 way_home 的 GitHub 主页<br>
+在校学生，习惯借助 AI 做理性分析：先把问题拆开、理清结构，再一步步验证，最后落到能用的小工具里。<br>
+关注协议分析与逆向工程，用 Python、JavaScript 写点趁手的小工具。<br>
 用 AI 辅助分析，但结论以实际验证为准。
 
-## 联系
+Email: way_homegg@163.com
 
-- 邮箱：way_homegg@163.com
-- GitHub：[@wayhomeGG](https://github.com/wayhomeGG)
+GitHub: [@wayhomeGG](https://github.com/wayhomeGG)
 
-## 免责声明
+学习/使用中: Python / JavaScript / Flask / GPX / FIT / TCX
+
+免责声明
 
 本账号（wayhomeGG）下的所有仓库及其中内容，仅供个人学习、技术研究与交流讨论使用，不构成任何形式的建议、承诺或担保。
 
